@@ -136,7 +136,7 @@
         </p>
 
         <div class="reveal mt-8 p-4 rounded-xl bg-white/5 border border-white/10 text-xs text-gray-400 max-w-2xl mx-auto leading-relaxed" style="transition-delay: 250ms;">
-          <strong class="text-white">In development:</strong> Authorization and synchronization are described here as the intended architecture. They have not been presented as live, tested services on this website.
+          <strong class="text-white">Live architecture:</strong> OAuth 2.0 seller authorization, order synchronization, fulfillment workflows, and product catalog management are live and available to authorized merchants at <a href="https://app.rubybugllc.com/" class="text-white underline hover:text-[#FF4500]">app.rubybugllc.com</a>.
         </div>
       </div>
     </section>
@@ -146,7 +146,7 @@
       <div class="container mx-auto px-6 max-w-5xl">
         <div class="reveal relative rounded-3xl overflow-hidden border border-white/10 bg-[#111] shadow-2xl group">
           <img src="assets/images/workflow-scene.jpg" alt="Five blocks in a row representing the intended workflow" class="w-full h-auto object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500">
-          <div class="absolute bottom-4 left-6 text-xs text-gray-400 font-mono">Illustrative sequence &bull; Not a live connection</div>
+          <div class="absolute bottom-4 left-6 text-xs text-gray-400 font-mono">Live OAuth 2.0 &amp; API sync workflow &bull; app.rubybugllc.com</div>
         </div>
       </div>
     </section>
@@ -163,7 +163,7 @@
         <article class="reveal p-8 md:p-10 rounded-2xl bg-[#0f0f0f] border border-white/10 hover:border-[#FF4500]/40 transition-all duration-300 relative group" id="step-connection">
           <div class="flex items-center justify-between mb-6">
             <span class="px-3 py-1 rounded-full bg-[#FF4500]/10 border border-[#FF4500]/30 text-xs font-mono font-bold text-[#FF4500]">STAGE 01</span>
-            <span class="text-xs font-mono text-gray-500 uppercase">In Development</span>
+            <span class="text-xs font-mono text-emerald-400 uppercase">Live</span>
           </div>
           <h3 class="text-2xl md:text-3xl font-serif text-white mb-4">Account Connection</h3>
           <p class="text-gray-300 leading-relaxed font-light text-base">
@@ -175,7 +175,7 @@
         <article class="reveal p-8 md:p-10 rounded-2xl bg-[#0f0f0f] border border-white/10 hover:border-[#FF4500]/40 transition-all duration-300 relative group" style="transition-delay: 100ms;" id="step-authorization">
           <div class="flex items-center justify-between mb-6">
             <span class="px-3 py-1 rounded-full bg-[#FF4500]/10 border border-[#FF4500]/30 text-xs font-mono font-bold text-[#FF4500]">STAGE 02</span>
-            <span class="text-xs font-mono text-gray-500 uppercase">In Development</span>
+            <span class="text-xs font-mono text-emerald-400 uppercase">Live</span>
           </div>
           <h3 class="text-2xl md:text-3xl font-serif text-white mb-4">Merchant Authorization</h3>
           <p class="text-gray-300 leading-relaxed font-light text-base">
@@ -187,11 +187,11 @@
         <article class="reveal p-8 md:p-10 rounded-2xl bg-[#0f0f0f] border border-white/10 hover:border-[#FF4500]/40 transition-all duration-300 relative group" style="transition-delay: 200ms;" id="step-integration">
           <div class="flex items-center justify-between mb-6">
             <span class="px-3 py-1 rounded-full bg-[#FF4500]/10 border border-[#FF4500]/30 text-xs font-mono font-bold text-[#FF4500]">STAGE 03</span>
-            <span class="text-xs font-mono text-gray-500 uppercase">In Development</span>
+            <span class="text-xs font-mono text-emerald-400 uppercase">Live</span>
           </div>
           <h3 class="text-2xl md:text-3xl font-serif text-white mb-4">Data Integration &amp; Ingestion</h3>
           <p class="text-gray-300 leading-relaxed font-light text-base">
-            Supported store information is retrieved through official API integrations (Shopify Partner API, Amazon SP-API, TikTok Shop Seller API). Data access is strictly bounded by approved scopes—data that an API does not expose will never be guessed or fabricated.
+            Supported store information is retrieved through official seller API integrations using approved OAuth 2.0 scopes. Data access is strictly bounded by authorized scopes—data that an API does not expose will never be guessed or fabricated.
           </p>
         </article>
 
@@ -199,7 +199,7 @@
         <article class="reveal p-8 md:p-10 rounded-2xl bg-[#0f0f0f] border border-white/10 hover:border-[#FF4500]/40 transition-all duration-300 relative group" style="transition-delay: 300ms;" id="step-management">
           <div class="flex items-center justify-between mb-6">
             <span class="px-3 py-1 rounded-full bg-[#FF4500]/10 border border-[#FF4500]/30 text-xs font-mono font-bold text-[#FF4500]">STAGE 04</span>
-            <span class="text-xs font-mono text-gray-500 uppercase">In Development</span>
+            <span class="text-xs font-mono text-emerald-400 uppercase">Live</span>
           </div>
           <h3 class="text-2xl md:text-3xl font-serif text-white mb-4">Centralized Fleet Management</h3>
           <p class="text-gray-300 leading-relaxed font-light text-base">
@@ -211,7 +211,7 @@
         <article class="reveal p-8 md:p-10 rounded-2xl bg-[#0f0f0f] border border-white/10 hover:border-[#FF4500]/40 transition-all duration-300 relative group" style="transition-delay: 400ms;" id="step-operations">
           <div class="flex items-center justify-between mb-6">
             <span class="px-3 py-1 rounded-full bg-[#FF4500]/10 border border-[#FF4500]/30 text-xs font-mono font-bold text-[#FF4500]">STAGE 05</span>
-            <span class="text-xs font-mono text-gray-500 uppercase">In Development</span>
+            <span class="text-xs font-mono text-emerald-400 uppercase">Live</span>
           </div>
           <h3 class="text-2xl md:text-3xl font-serif text-white mb-4">Daily Fulfillment &amp; Operations</h3>
           <p class="text-gray-300 leading-relaxed font-light text-base">
